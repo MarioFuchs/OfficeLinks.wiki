@@ -1,2 +1,2 @@
 # Excel
-[Deutsch](/MarioFuchs/OfficeLinks/wiki/Office-Links)
+[Deutsch](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
