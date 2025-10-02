@@ -1,2 +1,2 @@
 # Excel
-[text](url)
+[Deutsch](/Excel-Links-(Deutsch))
